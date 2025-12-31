@@ -1,0 +1,35 @@
+{
+  "name": "webauthn-react-plugin",
+  "version": "1.0.0",
+  "description": "A React plugin for passwordless authentication using WebAuthn (FIDO2)",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "babel src --out-dir dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "webauthn",
+    "fido2",
+    "passwordless",
+    "authentication",
+    "plugin"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@simplewebauthn/browser": "^13.2.2",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.23.0",
+    "@babel/preset-react": "^7.23.0"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  }
+}
